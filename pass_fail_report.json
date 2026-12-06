@@ -1,0 +1,101 @@
+{
+  "checks": [
+    {
+      "check_id": "blueprint_single_page",
+      "expected": "diagram count = 1",
+      "actual": "diagram count = 1",
+      "result": "PASS"
+    },
+    {
+      "check_id": "blueprint_chain_segments",
+      "expected": "6 verbatim segments ['获客与招商', '入会与入驻', '会员服务与空间运营', '资源对接与商机', '活动与内容', '续约与退出']",
+      "actual": "6 found: ['获客与招商', '入会与入驻', '会员服务与空间运营', '资源对接与商机', '活动与内容', '续约与退出']",
+      "result": "PASS"
+    },
+    {
+      "check_id": "blueprint_support_domains",
+      "expected": "4 verbatim domains ['财务结算', '知识与 SOP 管理', '员工与岗位管理', '数据与系统管理']",
+      "actual": "4 found: ['财务结算', '知识与 SOP 管理', '员工与岗位管理', '数据与系统管理']",
+      "result": "PASS"
+    },
+    {
+      "check_id": "blueprint_owner_module_annotation",
+      "expected": "0 boxes with blank owner/module annotation",
+      "actual": "10 annotated boxes, 0 blank violations",
+      "result": "PASS"
+    },
+    {
+      "check_id": "blueprint_chain_flow",
+      "expected": ">= 5 arrows chaining the 6 segments in order",
+      "actual": "5 chain arrows",
+      "result": "PASS"
+    },
+    {
+      "check_id": "catalog_columns",
+      "expected": "11 columns verbatim ['process_id', 'process_name', 'L1', 'L2', 'L3', 'owner_role', 'trigger_event', 'frequency', 'involved_roles', 'hosting_module', 'swimlane_this_phase']",
+      "actual": "['process_id', 'process_name', 'L1', 'L2', 'L3', 'owner_role', 'trigger_event', 'frequency', 'involved_roles', 'hosting_module', 'swimlane_this_phase']",
+      "result": "PASS"
+    },
+    {
+      "check_id": "l1_domain_count",
+      "expected": "distinct L1 >= 8",
+      "actual": "distinct L1 = 10: ['会员服务与空间运营', '入会与入驻', '员工与岗位管理', '数据与系统管理', '活动与内容', '知识与 SOP 管理', '续约与退出', '获客与招商', '财务结算', '资源对接与商机']",
+      "result": "PASS"
+    },
+    {
+      "check_id": "l3_process_count",
+      "expected": "L3 rows >= 40",
+      "actual": "L3 rows = 56",
+      "result": "PASS"
+    },
+    {
+      "check_id": "empty_cell_count",
+      "expected": "0 empty cells across 11 columns",
+      "actual": "0 empty: []",
+      "result": "PASS"
+    },
+    {
+      "check_id": "frequency_enum_closed",
+      "expected": "frequency in ['日', '周', '月', '年', '按需']",
+      "actual": "0 violations: []",
+      "result": "PASS"
+    },
+    {
+      "check_id": "hosting_module_enum_closed",
+      "expected": "hosting_module in ['会员数据中台与 CRM', '知识库与 SOP 工作台', '资源对接与商机流转', '招商业务员工作台', '微信小程序会员端', '官网', '管理驾驶舱', 'AI 辅助工具', '线下'] (fail-closed)",
+      "actual": "0 violations: []",
+      "result": "PASS"
+    },
+    {
+      "check_id": "swimlane_enum_closed",
+      "expected": "swimlane_this_phase in ['是', '否']",
+      "actual": "0 violations: []",
+      "result": "PASS"
+    },
+    {
+      "check_id": "swimlane_flagged_count",
+      "expected": "rows flagged 是 >= 18",
+      "actual": "18 rows flagged 是",
+      "result": "PASS"
+    },
+    {
+      "check_id": "swimlane_18_verbatim",
+      "expected": "all 18 order-named processes present and flagged 是",
+      "actual": "18/18 matched, missing: []",
+      "result": "PASS"
+    },
+    {
+      "check_id": "fail_closed_stray_module_reject",
+      "expected": "stray module value rejected with row id",
+      "actual": "rejected rows: ['STRAY-TEST']",
+      "result": "PASS"
+    },
+    {
+      "check_id": "fail_closed_offline_accept",
+      "expected": "'线下' accepted after replacement",
+      "actual": "rejected rows: []",
+      "result": "PASS"
+    }
+  ],
+  "all_pass": true
+}

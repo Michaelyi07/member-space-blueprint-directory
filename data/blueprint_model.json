@@ -1,0 +1,57 @@
+{
+  "chain_segments": [
+    {
+      "name": "获客与招商",
+      "owner_role": "招商主管",
+      "hosting_module": "招商业务员工作台"
+    },
+    {
+      "name": "入会与入驻",
+      "owner_role": "会员运营专员",
+      "hosting_module": "会员数据中台与 CRM"
+    },
+    {
+      "name": "会员服务与空间运营",
+      "owner_role": "空间运营主管",
+      "hosting_module": "微信小程序会员端"
+    },
+    {
+      "name": "资源对接与商机",
+      "owner_role": "资源运营主管",
+      "hosting_module": "资源对接与商机流转"
+    },
+    {
+      "name": "活动与内容",
+      "owner_role": "活动运营专员",
+      "hosting_module": "微信小程序会员端"
+    },
+    {
+      "name": "续约与退出",
+      "owner_role": "会员运营专员",
+      "hosting_module": "会员数据中台与 CRM"
+    }
+  ],
+  "support_domains": [
+    {
+      "name": "财务结算",
+      "owner_role": "财务主管",
+      "hosting_module": "会员数据中台与 CRM"
+    },
+    {
+      "name": "知识与 SOP 管理",
+      "owner_role": "知识管理专员",
+      "hosting_module": "知识库与 SOP 工作台"
+    },
+    {
+      "name": "员工与岗位管理",
+      "owner_role": "HR 专员",
+      "hosting_module": "会员数据中台与 CRM"
+    },
+    {
+      "name": "数据与系统管理",
+      "owner_role": "数据管理员",
+      "hosting_module": "管理驾驶舱"
+    }
+  ],
+  "note": "虚构测试数据；主责岗位与承载模块为示例标注，枚举值逐字取自订单原文。"
+}
