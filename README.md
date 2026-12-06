@@ -65,7 +65,9 @@ python -m venv .venv
 
 ## Regeneration note
 
-All deliverable artifacts are generated from the two sources in `data/`
-(`process_directory.json`, `blueprint_model.json`). Editing the source data and
-re-running the build scripts reproduces the Excel, blueprint and validation
-report deterministically.
+`process_directory.xlsx` is generated from `data/process_directory.json` by
+`build_excel.py`. The blueprint layout (segments, owner roles, hosting modules)
+is defined in `build_blueprint.py` and written to `data/blueprint_model.json`
+as a machine-readable copy; re-running `build_blueprint.py` regenerates
+`blueprint.drawio`, `blueprint.pdf` and `blueprint_preview.png` from that
+layout. `validator.py` regenerates `pass_fail_report.json` deterministically.
